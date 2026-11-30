@@ -1,26 +1,16 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import itparkLogo from '../assets/itpark-khorezm-logo.png';
 
-// Inline SVG matching the ITPark Khorezm logo exactly to look sharp and perfectly sized
 const ITParkLogo = () => (
-    <svg width="200" height="56" viewBox="0 0 200 56" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-auto h-12 md:h-14">
-        {/* Leaf/Shield Background */}
-        <path d="M30 2C47 2 59 18 55 36C51 54 9 54 5 36C1 18 13 2 30 2Z" fill="#7CB342"/>
-        {/* Person Head */}
-        <circle cx="30" cy="15" r="4.5" fill="white"/>
-        {/* Person Arms */}
-        <path d="M15 24 L30 29 L45 24" stroke="white" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round"/>
-        {/* Person Torso */}
-        <path d="M30 29 L30 54" stroke="white" strokeWidth="4.5" strokeLinecap="round"/>
-        {/* Person Hands */}
-        <circle cx="15" cy="24" r="3.5" fill="white"/>
-        <circle cx="45" cy="24" r="3.5" fill="white"/>
-
-        {/* Text Area */}
-        <text x="68" y="26" fontFamily="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" fontWeight="800" fontSize="24" fill="#333333" letterSpacing="0.02em">IT PARK</text>
-        <rect x="68" y="32" width="100" height="20" rx="4" fill="#7CB342"/>
-        <text x="76" y="47" fontFamily="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" fontWeight="600" fontSize="13" fill="#ffffff" letterSpacing="0.08em">KHOREZM</text>
-    </svg>
+    <img
+        src={itparkLogo}
+        alt="IT Park Khorezm"
+        width={516}
+        height={170}
+        loading="lazy"
+        className="w-auto h-10 md:h-12 object-contain"
+    />
 );
 
 const Experience = () => {
