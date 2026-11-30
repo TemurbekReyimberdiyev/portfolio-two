@@ -43,12 +43,13 @@
         "subtitle": "Examples of practical and robust systems solving real-world problems.",
         "view_all": "View all projects \u2192",
         "source_code": "Source Code",
-        "p1_title": "E-Commerce REST API",
-        "p1_desc": "A full-fledged Backend API for an e-commerce platform. Features include product management, cart, payment integration (Stripe/Click), and user authentication (JWT).",
-        "p2_title": "Automated Telegram Bot",
-        "p2_desc": "An AI-powered Telegram bot to automate customer service. It receives user queries, saves them to a database, and provides an admin panel for management.",
-        "p3_title": "Cryptocurrency Data Scraper",
-        "p3_desc": "A microservice that aggregates and analyzes cryptocurrency prices from various exchanges in real time, serving data to the frontend via WebSockets."
+        "visit_site": "Visit Website",
+        "p1_title": "IT Center Xorazm",
+        "p1_desc": "IT Park Khorezm — Modern IT professions center platform in Urgench featuring courses in programming, graphic design, video editing, mobilegraphy, and English.",
+        "p2_title": "My Khorezm",
+        "p2_desc": "A modern web platform uniting the Khorezm region, its opportunities, services, and digital ecosystem.",
+        "p3_title": "Kompyuter Savodxonligi",
+        "p3_desc": "IT Park Khorezm — Computer Literacy course platform. An authored course covering 24 topics including Windows, Word, Excel, PowerPoint, Internet, and practical exercises."
     },
     "experience": {
         "title": "Work Experience",

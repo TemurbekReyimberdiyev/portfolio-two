@@ -43,12 +43,13 @@
     "subtitle": "Haqiqiy muammolarni hal qiluvchi amaliy va ishonchli tizimlar namunasi.",
     "view_all": "Barcha loyihalarni ko'rish \u2192",
     "source_code": "Source Code",
-    "p1_title": "E-Commerce REST API",
-    "p1_desc": "To'liq huquqli elektron tijorat platformasi uchun Backend API. Maxsulotlarni boshqarish, savat, to'lov tizimini (Stripe/Click) integratsiyasi va foydalanuvchilar autentifikatsiyasi (JWT) amalga oshirilgan.",
-    "p2_title": "Avtomatlashtirilgan Telegram Bot",
-    "p2_desc": "Mijozlarga xizmat ko'rsatishni avtomatlashtirish uchun AI-ga asoslangan Telegram bot. Foydalanuvchi so'rovlarini qabul qilib, ma'lumotlar bazasiga saqlaydi va admin panel orqali boshqariladi.",
-    "p3_title": "Kriptovalyuta Data Scraper",
-    "p3_desc": "Turli birjalardan real vaqt rejimida kriptovalyuta narxlarini yig'uvchi va tahlil qiluvchi mikroservis. WebSocket orqali frontend-ga ma'lumot jo'natadi."
+    "visit_site": "Saytni ochish",
+    "p1_title": "IT Center Xorazm",
+    "p1_desc": "IT Park Xorazm — Urganch shahridagi zamonaviy IT kasblar markazi platformasi. Dasturlash, grafik dizayn, video montaj, mobilografiya va ingliz tili kurslari.",
+    "p2_title": "My Khorezm",
+    "p2_desc": "Xorazm viloyati, uning imkoniyatlari, xizmatlari hamda raqamli ekotizimini birlashtiruvchi zamonaviy veb-platforma.",
+    "p3_title": "Kompyuter Savodxonligi",
+    "p3_desc": "IT Park Xorazm — Kompyuter savodxonligi kursi platformasi. 24 ta mavzu, Windows, Word, Excel, PowerPoint, Internet va amaliyotni o'z ichiga olgan mualliflik kursi."
   },
   "experience": {
     "title": "Ish joylari",
